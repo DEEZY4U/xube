@@ -3,7 +3,7 @@ package manager
 import (
 	"fmt"
 
-	"github.com/DEEZY4U/xube/task"
+	"github.com/DEEZY4U/xube/internal/task"
 	"github.com/golang-collections/collections/queue"
 	"github.com/google/uuid"
 )
