@@ -11,7 +11,7 @@ import (
 )
 
 type Worker struct {
-	Nmae      string
+	Name      string
 	Queue     queue.Queue
 	Db        map[uuid.UUID]*task.Task
 	TaskCount int
