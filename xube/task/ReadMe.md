@@ -1,0 +1,8 @@
+- a user submits a task to the system
+- its been enqueued but is waiting to be scheduled
+- initial state: **PENDING**
+- later moveed into a state: **SCHEDDULED**
+- determined there is a machine that can run the task, but it is in the process of sending the task to the selected machine
+- if selected machine successfully starts the task, it moves into: **RUNNING**
+- upon completing the task or being stopped by a user, it moves into a state of **COMPLETED**
+- if at any point the task crashes or stops working as expected, then it move into a state of **FAILED**
